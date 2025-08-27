@@ -30,7 +30,8 @@ def main():
             string = '"' + data_dict[datak] + '"'
             print(string)
         else:
-            print(datak)
+            print("Error: not recognized datatype. Errorcode: 3")
+            return 3
 
     return 0
 
