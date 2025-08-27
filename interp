@@ -3,7 +3,19 @@ import json
 import sys
 
 def main():
-    print(sys.argv[1])
+    data = sys.stdin.read().strip()
+
+    data_dict = json.loads(data)
+    for datak in data_dict:
+        if datak == "Identifier":
+            print(data_dict[datak])
+        elif datak == "Number":
+            print(int(data_dict[datak]))
+        elif datak == "String":
+            print(data_dict[datak])
+        else:
+            print(datak)
+
 
 if __name__ == "__main__":
     main()
